@@ -1,7 +1,8 @@
 node_modules
 npm-debug.log*
 *.log
-.env
 
-#Ignore vscode AI rules
-.github\instructions\codacy.instructions.md
+# Local secrets
+.env
+.env.local
+.env.*.local
