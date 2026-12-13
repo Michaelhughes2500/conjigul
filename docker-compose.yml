@@ -1,0 +1,17 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+    container_name: conjigul-dev
+    ports:
+      - "8080:8080"
+    environment:
+      NODE_ENV: development
+      PORT: 8080
+    volumes:
+      - ./server.js:/app/server.js
+      - ./routes:/app/routes
+      - ./public:/app/public
+      - /app/node_modules
+    restart: unless-stopped
