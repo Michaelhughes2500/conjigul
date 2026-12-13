@@ -1,0 +1,10 @@
+.git
+.github
+.vscode
+node_modules
+dist
+coverage
+.env
+.env.*.local
+npm-debug.log*
+*.log
